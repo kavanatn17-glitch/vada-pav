@@ -1,0 +1,27 @@
+[3:05 PM, 2/12/2026] kavana: <!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <script src="{{ url_for('static', filename='js/password_toggle.js') }}"></script>
+</head>
+<body>
+<div class="container">
+    <h2>Login</h2>
+    <form method="post">
+        <input type="text" name="username" placeholder="Username" required>
+        <input type="password" id="loginPass" name="password" placeholder="Password" required>
+        <span class="eye" onclick="togglePassword('loginPass')">👁</span>
+        <button type="submit">Login</button>
+        <a href="/forgot-password">Forgot Password?</a>
+    </form>
+</div>
+</body>
+</html>
+ <div class="container">
+    <h2>Forgot Password</h2>
+    <form method="post">
+        <input type="email" name="email" placeholder="Email" required>
+        <button type="submit">Submit</button>
+    </form>
+</div>
